@@ -1,0 +1,11 @@
+.broker-management { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.broker-form { display: grid; gap: .5rem; max-width: 420px; margin: 1rem 0; }
+.broker-form label { display: grid; gap: .2rem; }
+.broker-error { color: #b00020; font-size: .85rem; }
+.broker-filters { display: flex; gap: .5rem; margin: 1rem 0; }
+.broker-table { width: 100%; border-collapse: collapse; }
+.broker-table th, .broker-table td { text-align: left; padding: .4rem; border-bottom: 1px solid #ddd; }
+.broker-badge { padding: .1rem .5rem; border-radius: 1rem; background: #eee; }
+.broker-active { background: #d4f4dd; }
+.broker-inactive { background: #e0e0e0; }
+.broker-on-leave { background: #fff0c2; }
